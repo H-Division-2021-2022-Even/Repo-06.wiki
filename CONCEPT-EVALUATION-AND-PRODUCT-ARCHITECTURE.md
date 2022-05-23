@@ -30,9 +30,23 @@
 
 # Selected design
 
+![WhatsApp Image 2022-05-23 at 2 29 15 PM](https://user-images.githubusercontent.com/104964590/169803720-a968daa9-8248-4a25-b87e-78c38345e9ee.jpeg)
+
+#Product Architecture
+
+
 # Function clustering
 
 <img width="291" alt="function clusturing" src="https://user-images.githubusercontent.com/104982949/169802566-13a6a651-677b-459f-9651-123ab028f6a9.png">
+
+## Subsystem list 
+|sl no|subsystem|
+|------|--------|
+|1|Accepting commands|
+|2|Indications|
+|3|Delivering the items|
+
+## Interacting between subsystem
 
 
 
