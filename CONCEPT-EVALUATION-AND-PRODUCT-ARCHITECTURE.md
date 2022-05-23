@@ -26,9 +26,15 @@
 |Score (-) |   | 2 | 40 | 0 | 7
 |Total |   | 52 | -25 | 0 | 15|
 
+# Justification for score giving
+
+# Selected design
+
 # Function clustering
 
 <img width="291" alt="function clusturing" src="https://user-images.githubusercontent.com/104982949/169802566-13a6a651-677b-459f-9651-123ab028f6a9.png">
+
+
 
 
  
