@@ -11,3 +11,5 @@
 |Cost|4|
 
 # Pugh chart
+
+
