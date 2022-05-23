@@ -24,11 +24,7 @@
 |Cost | 4 | 1 | -2 | DATUM | -1|
 |Score(+) |   | 54 | 15 | 0 | 22|
 |Score (-) |   | 2 | 40 | 0 | 7
-|Total |   | 52 | -25 | 0 | 15
-
-<!--EndFragment-->
-</body>
-</html>
+|Total |   | 52 | -25 | 0 | 15|
 
 # Function clustering
 
