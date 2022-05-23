@@ -32,5 +32,7 @@
 
 # Function clustering
 
-![function clustring](https://user-images.githubusercontent.com/104964590/169801710-c28b318a-0034-4de2-b14c-d9e686c61811.jpeg)
+<img width="291" alt="function clusturing" src="https://user-images.githubusercontent.com/104982949/169802566-13a6a651-677b-459f-9651-123ab028f6a9.png">
+
+
  
